@@ -14,7 +14,7 @@ A computer network is a group of two or more devices connected together to commu
 Data communication requires five essential components:
 
 | Component | Meaning |
-|---|---|
+
 | Message | Information being shared, such as text, images, audio or video. |
 | Sender | Device that sends the information. |
 | Receiver | Device that receives the information. |
